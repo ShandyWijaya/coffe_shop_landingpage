@@ -1,90 +1,319 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffe shop</title>
-    <link rel="stylesheet" type="text/css" href="cofffe.css">
-
-    <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
-    rel="stylesheet"
-/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-
-<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
+    <title>Coffee Shop - Cold Brew</title>
+    
+    <!-- Meta Tags untuk SEO -->
+    <meta name="description" content="Nikmati kopi terbaik dengan Cold Brew yang menyegarkan. Coffee shop dengan suasana nyaman dan harga terjangkau.">
+    <meta name="keywords" content="coffee shop, cold brew, kopi, kedai kopi, best coffee">
+    <meta name="author" content="Coffee Shop">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Logo/logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="cofffe.css">
+    
+    <!-- Boxicons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    
+    <!-- Remixicon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
 </head>
 <body>
-  <header>
-    <a href="#" class="logo">
-      <img src="Logo/logo.png">
-    </a>
-    <ul class="navlist">
-      <li><a href="#">About me</a></li>
-      <li><a href="#">Membership</a></li>
-      <li><a href="#">Events</a></li>
-      <li><a href="#">Contact</a></li>
 
-    </ul>
-    <div class="right-content">
-      <a href="#" class="nav-btn">Sign In</a>
-      <div class="bx bx-menu" id="menu-icon"></div>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-coffee">
+            <i class="ri-cup-fill"></i>
+            <p>Loading...</p>
+        </div>
     </div>
 
-  </header>
-
-  <section class="hero">
-    <div class="hero-text">
-      <h5 data-aos="fade-right" data-aos-duration="1400">#Iced Coffe for hot days</h5>
-      <h1 data-aos="zoom-in-left" data-aos-duration="1400" data-aos-delay="200" >Cold Brew</h1>
-      <p data-aos="fade-right" data-aos-duration="1400" data-aos-delay="300">Boots your procdutivity and build your mood with a
-        glass of coffe in the morning.Coffe has a stimulating
-        effect.
-      </p>
-
-      <div class="main-hero" data-aos="flip-down" data-aos-duration="1400" data-aos-delay="400">
-        <a href="#" class="btn">Order Now</a>
-        <a href="#" class="price">
-          Rp10.000 <span>Regular Price</span>
+    <!-- Header -->
+    <header id="header">
+        <a href="#" class="logo">
+            <img src="Logo/logo.png" alt="Coffee Shop Logo">
         </a>
+        
+        <ul class="navlist" id="navlist">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <div class="right-content">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i class="ri-sun-line"></i>
+            </button>
+            <a href="#" class="nav-btn">Sign In</a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
 
-      </div>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h5 data-aos="fade-right" data-aos-duration="1400">#Iced Coffee for hot days</h5>
+            <h1 data-aos="zoom-in-left" data-aos-duration="1400" data-aos-delay="200">Cold Brew</h1>
+            <p data-aos="fade-right" data-aos-duration="1400" data-aos-delay="300">
+                Boost your productivity and build your mood with a glass of coffee in the morning. 
+                Coffee has a stimulating effect.
+            </p>
+            <div class="main-hero" data-aos="flip-down" data-aos-duration="1400" data-aos-delay="400">
+                <a href="#menu" class="btn">Order Now</a>
+                <div class="price">
+                    Rp10.000 <span>Regular Price</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-img" data-aos="zoom-in" data-aos-duration="1400">
+            <img src="hero.png" alt="Cold Brew Coffee">
+        </div>
+    </section>
 
-    </div>
-    <div class="hero-img" data-aos="zoom-in" data-aos-duration="1400">
-      <img src="hero.png">
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-img" data-aos="fade-right" data-aos-duration="1400">
+                <img src="images/barsita.jpg" alt="About Us">
+            </div>
+            <div class="about-text" data-aos="fade-left" data-aos-duration="1400">
+                <h5>About Us</h5>
+                <h2>We Serve The Best <span>Coffee</span></h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                   Quisquam, voluptatum. Quisquam, voluptatum. Quisquam, 
+                   voluptatum. Quisquam, voluptatum.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="ri-coffee-fill"></i>
+                        <span>100% Arabica</span>
+                    </div>
+                    <div class="feature">
+                        <i class="ri-award-fill"></i>
+                        <span>Best Quality</span>
+                    </div>
+                    <div class="feature">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast Service</span>
+                    </div>
+                </div>
+                <a href="#menu" class="btn">Our Menu</a>
+            </div>
+        </div>
+    </section>
 
-    </div>
-  </section>
-  <div class="icons">
-    <a href="#" data-aos="zoom-in-left" fade-in="1400" data-aos-duration="600" ><i class="ri-facebook-fill"></i></a>
-    <a href="#" data-aos="zoom-in-left" fade-in="1400" data-aos-duration="700" ><i class="ri-youtube-fill"></i></a>
-    <a href="#" data-aos="zoom-in-left" fade-in="1400" data-aos-duration="800" ><i class="ri-twitter-x-line"></i></a>
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="menu-header" data-aos="fade-up" data-aos-duration="1400">
+            <h5>Our Menu</h5>
+            <h2>Popular <span>Menu</span></h2>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card" data-aos="flip-up" data-aos-duration="1400">
+                <img src="images/espresso.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Strong and bold coffee</p>
+                <div class="menu-price">
+                    Rp15.000
+                    <button class="btn-small order-btn">Order</button>
+                </div>
+            </div>
+            <div class="menu-card" data-aos="flip-up" data-aos-duration="1400" data-aos-delay="200">
+                <img src="images/cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Smooth and creamy</p>
+                <div class="menu-price">
+                    Rp18.000
+                    <button class="btn-small order-btn">Order</button>
+                </div>
+            </div>
+            <div class="menu-card" data-aos="flip-up" data-aos-duration="1400" data-aos-delay="400">
+                <img src="images/latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p>Perfect balance of coffee and milk</p>
+                <div class="menu-price">
+                    Rp20.000
+                    <button class="btn-small order-btn">Order</button>
+                </div>
+            </div>
+            <div class="menu-card" data-aos="flip-up" data-aos-duration="1400" data-aos-delay="600">
+                <img src="images/icedbrew.jpg" alt="Cold Brew">
+                <h3>Cold Brew</h3>
+                <p>Smooth and refreshing</p>
+                <div class="menu-price">
+                    Rp22.000
+                    <button class="btn-small order-btn">Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  </div>
-  <div class="scroll" data-aos="zoom-out-down" data-aos-duration="1400" data-aos-delay="550" >
-    <a href="#">
-      <i class="ri-scroll-to-bottom-line"></i>"></i>
-      Scroll Down
-    </a>
-  </div>
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonial-header" data-aos="fade-up" data-aos-duration="1400">
+            <h5>Testimonials</h5>
+            <h2>What Our <span>Customers Say</span></h2>
+        </div>
+        <div class="testimonial-slider" data-aos="zoom-in" data-aos-duration="1400">
+            <div class="testimonial-card active">
+                <i class="ri-double-quotes-l"></i>
+                <p>"Best coffee in town! The cold brew is amazing and the atmosphere is perfect for working."</p>
+                <div class="customer">
+                    <img src="images/customer1.jpg" alt="Customer">
+                    <div class="customer-info">
+                        <h4>John Doe</h4>
+                        <span>Regular Customer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="ri-double-quotes-l"></i>
+                <p>"I love the ambiance and the staff is very friendly. Highly recommended!"</p>
+                <div class="customer">
+                    <img src="images/customer2.jpg" alt="Customer">
+                    <div class="customer-info">
+                        <h4>Jane Smith</h4>
+                        <span>Coffee Lover</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="ri-double-quotes-l"></i>
+                <p>"The best place to hangout with friends. Great coffee and delicious pastries."</p>
+                <div class="customer">
+                    <img src="images/customer3.jpg" alt="Customer">
+                    <div class="customer-info">
+                        <h4>Mike Johnson</h4>
+                        <span>Food Blogger</span>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev" id="prevTestimonial"><i class="ri-arrow-left-s-line"></i></button>
+            <button class="slider-btn next" id="nextTestimonial"><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+    </section>
 
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right" data-aos-duration="1400">
+                <h5>Contact Us</h5>
+                <h2>Get In <span>Touch</span></h2>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="ri-map-pin-fill"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Jl. Coffee No. 123, Jakarta</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-phone-fill"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-mail-fill"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@coffeeshop.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-time-fill"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Sun: 08:00 - 22:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form" data-aos="fade-left" data-aos-duration="1400">
+                <form id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject">
+                    <textarea placeholder="Message" rows="5" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Coffee Shop</h3>
+                <p>Your daily dose of happiness in a cup.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ri-facebook-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-fill"></i></a>
+                    <a href="#"><i class="ri-twitter-fill"></i></a>
+                    <a href="#"><i class="ri-youtube-fill"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers</p>
+                <form id="newsletterForm">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit"><i class="ri-send-plane-fill"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Coffee Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" aria-label="Back to top">
+        <i class="ri-arrow-up-s-line"></i>
+    </button>
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
+    <!-- AOS Script -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script>
-      AOS.init({
-        offset:1,
-      });
-
+        AOS.init({
+            offset: 50,
+            duration: 1000,
+            once: true,
+        });
     </script>
-
 </body>
 </html>
